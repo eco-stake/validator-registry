@@ -1,0 +1,10 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "stake.inolah",
+  "chains": [
+    {
+      "name": "cryptoorgchain",
+      "address": "crocncl15wphtrqekhsted9fg4t7mm2a00u7ke7pu3965e"
+    }
+  ]
+}
