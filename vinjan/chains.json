@@ -1,0 +1,33 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Vinjan.Inc",
+  "chains": [
+    {
+      "name": "atomone",
+      "address": "atonevaloper17x76ltae2x4e93t8hry6fxeynlr29n7h9wzfmf",
+      "restake": {
+        "address": "atone12fu5nsxut8472g6e74lvygdnzcz3ss0mnjeylq",
+        "run_time": "every 12 hours",
+        "minimum_reward": 1000
+     }
+    },
+    {
+      "name": "epix",
+      "address": "epixvaloper1gvwnfhd3ngsevw35y43ftvm69empwxtsgmvwfw",
+      "restake": {
+        "address": "epix1wy59fpu5m6m5h7t7upeg59cp98z9dpxy6dz94u",
+        "run_time": "every 3 hours",
+        "minimum_reward": 100000000000000000   
+    }
+    },
+    {
+      "name": "thejaynetwork",
+      "address": "yjayvaloper1zuv7m0jy4hrxyk4xxw65wfxu7mf0dywnc9y2en",
+      "restake": {
+        "address": "yjay12fu5nsxut8472g6e74lvygdnzcz3ss0md7nuer",
+        "run_time": "every 12 hours",
+        "minimum_reward": 500000    
+      }
+    }
+  ]
+}

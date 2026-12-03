@@ -1,0 +1,87 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "BIERFORGE Validators",
+  "chains": [
+    {
+      "name": "humans",
+      "address": "humanvaloper1v9v98f7zft6rm27dvthdcsm95gkp55twqq5gq6",
+      "restake": {
+        "address": "human1ayttg2punr4v75hsjnt223x0xmp9fs64felv4j",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000000000000000
+      }
+    },
+    {
+      "name": "bitcanna",
+      "address": "bcnavaloper1rmwnvxspdr33kh6mlh6dwps6vqwkfcyvfjvc9w",
+      "restake": {
+        "address": "bcna1pchsyu3d8c0fezekqmh7ymkesv3gr0scnhrqj0",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "lumnetwork",
+      "address": "lumvaloper1yn95eh4mff0495ul8rlcq278j7ap3fxdk389ev",
+      "restake": {
+        "address": "lum1pchsyu3d8c0fezekqmh7ymkesv3gr0scudwg0f",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "provenance",
+      "address": "pbvaloper199jfznp39pp7c029qzxz0nds40nqgaxe2e0w3u",
+      "restake": {
+        "address": "pb13vkk5a9m8w4mvw8ayzu3pp4vds9f4hq90up5dn",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000000
+      }
+    },
+    {
+      "name": "beezee",
+      "address": "bzevaloper10dcm7hqv9a5ajdjr9ctcu5pgg2969ag7qx0nyg",
+      "restake": {
+        "address": "bze1pchsyu3d8c0fezekqmh7ymkesv3gr0sc5rl2g2",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "realio",
+      "address": "realiovaloper1s3n5vzt0ynwyrl48ph5fp43fgt6edsccxwhfw4",
+      "restake": {
+        "address": "realio1ayttg2punr4v75hsjnt223x0xmp9fs64zr4gjh",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000000000000000
+      }
+    },
+    {
+      "name": "atomone",
+      "address": "atonevaloper1crsm4ds7tgwx6zhea3k3qt0hj82k3k4lq3qj4j",
+      "restake": {
+        "address": "atone1pchsyu3d8c0fezekqmh7ymkesv3gr0sc880xv9",
+        "run_time": "every 1 minute",
+        "minimum_reward": 10000
+      }
+    },
+    {
+      "name": "blockx",
+      "address": "blockxvaloper1mn0jcdhhqsfn5vf2ekrxcf580pp7wl8qur474j",
+      "restake": {
+        "address": "blockx1ayttg2punr4v75hsjnt223x0xmp9fs64j7sk2c",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000000000000000
+      }
+    },
+    {
+      "name": "dungeon",
+      "address": "dungeonvaloper1knzey824lt7st320l6jcuce09u9mm5f5kn07zj",
+      "restake": {
+        "address": "dungeon1pchsyu3d8c0fezekqmh7ymkesv3gr0sc85v8sx",
+        "run_time": "every 1 minute",
+        "minimum_reward": 100000
+      }
+    }
+  ]
+}

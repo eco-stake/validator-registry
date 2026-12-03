@@ -1,0 +1,294 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Kleomedes",
+  "chains": [
+    {
+      "name": "cheqd",
+      "address": "cheqdvaloper1s02t0gudrjggwjsfq8rr7e9dk9mfu0xv0kd355",
+      "restake": {
+        "address": "cheqd1u70wcatgp2m7n86zdvr979f66s3ystpxqg8q5d",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000000
+      }
+    },
+    {
+      "name": "chihuahua",
+      "address": "chihuahuavaloper1tzk3kzjy7fj4w37hm5v48c2t8vvgukzcqgkz8k",
+      "restake": {
+        "address": "chihuahua1u70wcatgp2m7n86zdvr979f66s3ystpxdlxw77",
+        "run_time": "every 15 minutes",
+        "minimum_reward": 10000000
+      }
+    },
+    {
+      "name": "cosmoshub",
+      "address": "cosmosvaloper1sgcfa5z7dmhekhf79m040natu37unyuek54tp7",
+      "restake": {
+        "address": "cosmos1u70wcatgp2m7n86zdvr979f66s3ystpxw2tqlu",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "fetchhub",
+      "address": "fetchvaloper1euqdrhevxg6gdzaphs7d3uulagxehex3fev6m3",
+      "restake": {
+        "address": "fetch1u70wcatgp2m7n86zdvr979f66s3ystpxahzyat",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000000000000000
+      }
+    },
+    {
+      "name": "jackal",
+      "address": "jklvaloper1p9vt93vk6jzc0hlw7cywzh7tdc6t48xen7ceyl",
+      "restake": {
+        "address": "jkl1u70wcatgp2m7n86zdvr979f66s3ystpxh593xr",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "juno",
+      "address": "junovaloper1x8u2ypdr35802tjyjqyxan8x85fzxe6sk0qmh8",
+      "restake": {
+        "address": "juno1u70wcatgp2m7n86zdvr979f66s3ystpxccgmcq",
+        "run_time": "every 1 hour",
+        "minimum_reward": 200000
+      }
+    },
+    {
+      "name": "osmosis",
+      "address": "osmovaloper1mmzazkl47l9e7aqrygp5kks9n30gcc730qlmwe",
+      "restake": {
+        "address": "osmo1u70wcatgp2m7n86zdvr979f66s3ystpxx3csfw",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "persistence",
+      "address": "persistencevaloper1c386cr9kzxs83h60qsuwyv8f0gnl2y47t744sq",
+      "restake": {
+        "address": "persistence1u70wcatgp2m7n86zdvr979f66s3ystpxqxdn3c",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "shentu",
+      "address": "shentuvaloper1ppeu2c9nkkptmhu2vxmwt2pjfyvn4pwllup8wu",
+      "restake": {
+        "address": "shentu1u70wcatgp2m7n86zdvr979f66s3ystpxx70edp",
+        "run_time": "every 1 hour",
+        "minimum_reward": 2000000
+      }
+    },
+      {
+      "name": "stride",
+      "address": "stridevaloper128et6kpyl8ldcpklr2s2a6js2v7qk354xg5kxp",
+      "restake": {
+        "address": "stride1u70wcatgp2m7n86zdvr979f66s3ystpxdptuts",
+        "run_time": "every 1 hour",
+        "minimum_reward": 2000000
+      }
+    },
+      {
+      "name": "kava",
+      "address": "kavavaloper1dvjjqvkned0n7cx0ytsj8wt85xv3nnj9rkftx5",
+      "restake": {
+        "address": "kava1tpnpxelzldea7436nwkq09s8483fwq37wymh6g",
+        "run_time": "every 1 hour",
+        "minimum_reward": 2000000
+      }
+    },
+      {
+      "name": "akash",
+      "address": "akashvaloper10xzfwyvguf6eepfewjlptwzz2ylh37a25xzeqt",
+      "restake": {
+        "address": "akash1u70wcatgp2m7n86zdvr979f66s3ystpxr3x8xx",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+    {
+      "name": "sentinel",
+      "address": "sentvaloper1az99tqlzvsrdhuhau7f79u808wkmrtusmq9x42",
+      "restake": {
+        "address": "sent1u70wcatgp2m7n86zdvr979f66s3ystpx43aemn",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "passage",
+      "address": "pasgvaloper1325cykk2m3x445hsymyhx98enlpheplm7s4mzd",
+      "restake": {
+        "address": "pasg1u70wcatgp2m7n86zdvr979f66s3ystpxdjj6jr",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+      {
+      "name": "oraichain",
+      "address": "oraivaloper16spaytw7nhdrv9lar0quwj6eex8cw9pvmtynxd",
+      "restake": {
+        "address": "orai1u70wcatgp2m7n86zdvr979f66s3ystpxaear70",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+      {
+      "name": "bandchain",
+      "address": "bandvaloper157jzxupqvcrk29cmdnxgwpy947za08aw9tq5re",
+      "restake": {
+        "address": "band1ke7gyn9gug4n4wdkd8l6evh8xwrsmq578e6lvc",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "kyve",
+      "address": "kyvevaloper1dr8kxh8ltycr322xnepyzm75v8rze8f2ywk02s",
+      "restake": {
+        "address": "kyve1u70wcatgp2m7n86zdvr979f66s3ystpxeyxk5c",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "seda",
+      "address": "sedavaloper18enlsxtmxa5eqqfpnn0sqwf7n0a6knr8mlgupm",
+      "restake": {
+        "address": "seda1u70wcatgp2m7n86zdvr979f66s3ystpxcy8cua",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "quicksilver",
+      "address": "quickvaloper1ag75z0n3nhwzqg9m86v5xads0a3ksgdmzgc8de",
+      "restake": {
+        "address": "quick1u70wcatgp2m7n86zdvr979f66s3ystpx9wmjxw",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "atomone",
+      "address": "atonevaloper1re7e8n5arf7c69mr75fqp2v5lcl0ftrr56uxkm",
+      "restake": {
+        "address": "atone1u70wcatgp2m7n86zdvr979f66s3ystpxq2h8fy",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "xion",
+      "address": "xionvaloper132q9hsj56y4vkpaj9xmnu8vth0vkfrxynd7n6v",
+      "restake": {
+        "address": "xion1u70wcatgp2m7n86zdvr979f66s3ystpxvr3zfh",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+      {
+      "name": "babylon",
+      "address": "bbnvaloper1pljmze5cw688lpcx65xm0fqtt0d24llvf44gtx",
+      "restake": {
+        "address": "bbn1u70wcatgp2m7n86zdvr979f66s3ystpxe563q9",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "neutron",
+      "address": "neutronvaloper1cvwrxye2g79ggstv403rn7tu952hs88udwclch",
+      "restake": {
+        "address": "neutron1u70wcatgp2m7n86zdvr979f66s3ystpx24zz9m",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "arkeo",
+      "address": "arkeovaloper1r7kjk07a97v4gmq0jp7d98l4wj7dk7nxvyvs68",
+      "restake": {
+        "address": "arkeo1u70wcatgp2m7n86zdvr979f66s3ystpxd279ze",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "dungeon",
+      "address": "dungeonvaloper1syqr85xl83hthhhn7j8jeu8qud8gupz4awg4ss",
+      "restake": {
+        "address": "dungeon1u70wcatgp2m7n86zdvr979f66s3ystpxqe5x48",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "axone",
+      "address": "axonevaloper1lmekyhqm84hwruwfqw8gv53mk7mzwmv8wqkkcu",
+      "restake": {
+        "address": "axone1u70wcatgp2m7n86zdvr979f66s3ystpxdv8htp",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "symphony",
+      "address": "symphonyvaloper1x4qamx9ft4jkfztdyr7n6h93yqmjuttwzf7873",
+      "restake": {
+        "address": "symphony1u70wcatgp2m7n86zdvr979f66s3ystpxejt0d6",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "lumera",
+      "address": "lumeravaloper1re9t98s4zyj3s5hwrhmj8az8lvg090y9kgmdte",
+      "restake": {
+        "address": "lumera1u70wcatgp2m7n86zdvr979f66s3ystpxk4tm3w",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "bitway",
+      "address": "bitwayvaloper1qqzsvrq4zswpw9c0psrpjzcwzgg3vxqnzq0pc8qxp5gsv9c7zqvqsaye0nh",
+      "restake": {
+        "address": "bitway1u70wcatgp2m7n86zdvr979f66s3ystpxzllhxr",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "provenance",
+      "address": "pbvaloper1w0ae648mwvcdeecxtx9u55546fq5afwkc3nkfc",
+      "restake": {
+        "address": "pb1er96u9jdy8htx9dyxhn0w8ny4zq3dmmlz3yu27",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "pocket",
+      "address": "poktvaloper16e5nljedgjfaajcjg9p4a2x4tc78daq9yr56mq",
+      "restake": {
+        "address": "pokt1u70wcatgp2m7n86zdvr979f66s3ystpxnv55ry",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    },
+      {
+      "name": "lava",
+      "address": "lava@valoper1h6hz8hz45gfym5pmlcaqjmkffku4ztv620u509",
+      "restake": {
+        "address": "lava@1u70wcatgp2m7n86zdvr979f66s3ystpxkju9c3",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Indonode",
+  "chains": [
+    {
+      "name": "planq",
+      "address": "plqvaloper123a9zth3jyeurj5zdthxk9zkhufsc5jw2lwjn2",
+      "restake": {
+        "address": "plq1uza65au6wdkqyx83mzwhwl0x2jvhpq8z5p5qgq",
+        "run_time": "every 1 hour",
+        "minimum_reward": 10000000000000000
+      }
+    },
+    {
+      "name": "source",
+      "address": "sourcevaloper12q8uzsmtc0vs4wryvjmk5hnyv559dqcwc48yj3",
+      "restake": {
+        "address": "source140fe54nq7yn9ll3lk02zk9nfwxr6338fdtq54a",
+        "run_time": "every 1 hour",
+        "minimum_reward": 10000
+      }
+    },
+      {
+      "name": "chain4energy",
+      "address": "c4evaloper1wwr4ctky20qqjfc8t6a698alljf8tc7v02nnhp",
+      "restake": {
+        "address": "c4e140fe54nq7yn9ll3lk02zk9nfwxr6338fgqq8ua",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "axone",
+      "address": "axonevaloper1th4hqeygmwdvqgv022agwudnhrvy9ex43xlzqw",
+      "restake": {
+        "address": "axone140fe54nq7yn9ll3lk02zk9nfwxr6338fg74a37",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }
+    },
+      {
+      "name": "atomone",
+      "address": "atonevaloper10mf53lhx7x2s7vgrulsxq4g2z9n7dm4t472su3",
+      "restake": {
+        "address": "atone140fe54nq7yn9ll3lk02zk9nfwxr6338f9c9dnm",
+        "run_time": "every 1 hour",
+        "minimum_reward": 10000000
+      }     
+    },
+      {
+      "name": "epix",
+      "address": "epixvaloper1ev90uwdtfars9d989x250ul8xq77mvlpewfl6u",
+      "restake": {
+        "address": "epix1uza65au6wdkqyx83mzwhwl0x2jvhpq8zgj2ffg",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000
+      }     
+    },
+    {
+      "name": "realio",
+      "address": "realiovaloper15w6rmc2jh7u4w78cl4mqrv5tx25f4dss37u3z0",
+      "restake": {
+        "address": "realio1uza65au6wdkqyx83mzwhwl0x2jvhpq8z5vqkjf",
+        "run_time": "every 1 hour",
+        "minimum_reward": 100000000000000000
+      }
+    }
+  ]
+}

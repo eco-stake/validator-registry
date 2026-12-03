@@ -1,0 +1,24 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "dnsarz",
+  "chains": [
+    {
+      "name": "epix",
+      "address": "epixvaloper1qjynz59x6c0y2l5cf7gtyl8arjpg0k0rejn0lk",
+      "restake": {
+        "address": "epix1tj5az59vpuh63em62zntpgd0kfl0u57juh9878",
+        "run_time": "every 2 hours",
+        "minimum_reward": 1000000000000000000
+      }
+    },
+    {
+      "name": "bitbadges",
+      "address": "bbvaloper1k4nuty5hd9gqzvr4lfhhhhudzm7xtz9mjx4skv",
+      "restake": {
+        "address": "bb15m2kq8n94kr440sj9us7rnj45fkdugkg4acmx8",
+        "run_time": "every 2 hours",
+        "minimum_reward": 1000000
+     }
+    }
+  ]
+}

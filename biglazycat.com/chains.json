@@ -1,0 +1,28 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "🐱biglazycat.com",
+  "chains": [
+    {
+      "name": "cosmoshub",
+      "address": "cosmosvaloper160794m2vw5yu2dvmsw8lcjh33ur26myjxurm4n",
+      "restake": {
+        "address": "cosmos14x94hjtjfzl4mwm6ucahfp5tjcct2e6er8x873",
+        "run_time": [
+          "01:00",
+          "03:00",
+          "05:00",
+          "07:00",
+          "09:00",
+          "11:00",
+          "13:00",
+          "15:00",
+          "17:00",
+          "19:00",
+          "21:00",
+          "23:00"
+        ],
+        "minimum_reward": 500000
+      }
+    }
+  ]
+}

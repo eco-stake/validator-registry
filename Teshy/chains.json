@@ -1,0 +1,15 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Teshy 103k Bonded RIO",
+  "chains": [
+    {
+      "name": "realio",
+      "address": "realiovaloper1fvh0yq5v8n5c2yz0cs5pkfdgx5t77x6vm3pr6y",
+      "restake": {
+        "address": "realio10eq6w0a7fpety33uag2f55e9tewxazt4v28aem",
+        "run_time": "01:00",
+        "minimum_reward": 1000000000000000000
+      }
+    }
+  ]
+}

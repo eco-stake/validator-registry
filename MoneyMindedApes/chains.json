@@ -1,0 +1,19 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "MoneyMindedApes",
+  "chains": [
+    {
+      "name": "coreum",
+      "address": "corevaloper1d64a0wd7urnu8fqgv03kzymzgtr7lep5jakkgg",
+      "restake": {
+        "address": "core1umkwvnm872q0aujcscdh02az0km56jffjnyl75",
+        "run_time": [
+		  "07:00",
+		  "15:00",
+		  "23:00"
+        ],
+        "minimum_reward": 5000000
+      }
+    }
+ ]
+}

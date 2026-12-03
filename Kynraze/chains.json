@@ -1,0 +1,87 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Kynraze",
+  "chains": [
+    {
+      "name": "oraichain",
+      "address": "oraivaloper1nz536ksw72suq2efzy4662cmveh5uwewz7eq5x",
+      "restake": {
+        "address": "orai12alxgv7rsq5fjjlxjmyt6qg0zepvdam58jnl6y",
+        "run_time": "every 4 hours",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "cheqd",
+      "address": "cheqdvaloper122hhp47p8h2cmrmetp7hwevw35v2vpcjfnh7ru",
+      "restake": {
+        "address": "cheqd12alxgv7rsq5fjjlxjmyt6qg0zepvdam56rfusx",
+        "run_time": "every 4 hours",
+        "minimum_reward": 100000000
+      }
+    },
+    {
+      "name": "shentu",
+      "address": "shentuvaloper1r2cfuygnrr9a7plmnh7r5p9ueqsv6jh2m5yp9q",
+      "restake": {
+        "address": "shentu12alxgv7rsq5fjjlxjmyt6qg0zepvdam5u4p9f2",
+        "run_time": "every 4 hours",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "realio",
+      "address": "realiovaloper1nttku3m73kuklndf7safz5yd50nxf2dqf9psyk",
+      "restake": {
+        "address": "realio1aukc6sntt2kq6hxpsq8re8qzq5qqqvg3zjls4s",
+        "run_time": "every 4 hours",
+        "minimum_reward": 100000000000000000
+      }
+    },
+    {
+      "name": "dymension",
+      "address": "dymvaloper1her95p3up7kf4eqprd0hmdn8w860w87qkecmmm",
+      "restake": {
+        "address": "dym1aukc6sntt2kq6hxpsq8re8qzq5qqqvg3e6huvy",
+        "run_time": "every 4 hours",
+        "minimum_reward": 10000000000000000
+      }
+    },
+    {
+      "name": "atomone",
+      "address": "atonevaloper12gpns3u5aguwl8n5n6j7x94tm98nfvljlxhq8l",
+      "restake": {
+        "address": "atone12alxgv7rsq5fjjlxjmyt6qg0zepvdam56pemd0",
+        "run_time": "every 4 hours",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "mantrachain",
+      "address": "mantravaloper145anlsh3fzvmslstfm7apzhwj6jkw4qu9nqfep",
+      "restake": {
+        "address": "mantra12alxgv7rsq5fjjlxjmyt6qg0zepvdam5l20ccd",
+        "run_time": "every 4 hour",
+        "minimum_reward": 1000000000000000000
+      }
+    },
+    {
+      "name": "kiichain",
+      "address": "kiivaloper1tzp7cfhnvk987460842cqs7xvuu5nha803s69a",
+      "restake": {
+        "address": "kii1aukc6sntt2kq6hxpsq8re8qzq5qqqvg3jvpsl4",
+        "run_time": "every 4 hour",
+        "minimum_reward": 1000000000000000000
+      }
+    },
+    {
+      "name": "saga",
+      "address": "sagavaloper10dw92zklnxgqhzl545xnx7ua57xqusuu5uhkne",
+      "restake": {
+        "address": "saga12alxgv7rsq5fjjlxjmyt6qg0zepvdam52juwu3",
+        "run_time": "every 4 hour",
+        "minimum_reward": 100000
+      }
+    }
+  ]
+}

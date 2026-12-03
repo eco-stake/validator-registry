@@ -1,0 +1,123 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "landeros",
+  "chains": [
+    {
+      "name": "cosmoshub",
+      "address": "cosmosvaloper1ljunhq7dvwctqn40wv55t52562endx3p4hm06u",
+      "restake": {
+        "address": "cosmos12pt2ds9cu80yruy5t86fuuz5t6tm37ajaq3ahu",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+     {
+      "name": "celestia",
+      "address": "celestiavaloper18qglp3zgm8d4jf76q2t85kn5as42qqumfgap6d",
+      "restake": {
+        "address": "celestia12pt2ds9cu80yruy5t86fuuz5t6tm37ajv2qdd3",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+     {
+      "name": "chain4energy",
+      "address": "c4evaloper1zd68np56482yp68udw7vpz2z756cvqzvw70ntm",
+      "restake": {
+        "address": "c4e12pt2ds9cu80yruy5t86fuuz5t6tm37aj7cgswz",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "axone",
+      "address": "axonevaloper1eat8r57mqnwl5wdx5jz9j4ua3afw33wppz7kmm",
+      "restake": {
+        "address": "axone12pt2ds9cu80yruy5t86fuuz5t6tm37aj7xa2rp",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "genesisl1",
+      "address": "genesisvaloper1zg69d92dn57pgawvmtsvq945k6mq45605nne5l",
+      "restake": {
+        "address": "genesis12pt2ds9cu80yruy5t86fuuz5t6tm37ajrf9tnf",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "mantrachain",
+      "address": "mantravaloper1qdqvzsx084sc80gk3tvz4vpq6qkx5jgqt0r9k5",
+      "restake": {
+        "address": "mantra1tycj5llp8gjw00zxgf2wqt682ukx36q6jxh3zg",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+     {
+      "name": "pocket",
+      "address": "poktvaloper1v75vz2760xd5ncdd8fe0leyq0ujsdxca3ggq8y",
+      "restake": {
+        "address": "pokt12pt2ds9cu80yruy5t86fuuz5t6tm37ajqxwfty",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name": "haqq",
+      "address": "haqqvaloper1ysps8cnwp868hw3srcsy8mkk9cvv7g70evv2v9",
+      "restake": {
+        "address": "haqq1tycj5llp8gjw00zxgf2wqt682ukx36q6m2gxly",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 1000000000000000000
+      }
+    },
+    {
+      "name": "uptick",
+      "address": "uptickvaloper1h3cltqvxttn8707kk62v42cnj7gnxg2zhghk4f",
+      "restake": {
+        "address": "uptick1tycj5llp8gjw00zxgf2wqt682ukx36q62tpwcr",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 1000000000000000000
+      }
+    },
+    {
+      "name": "provenance",
+      "address": "pbvaloper12k2la3gulf6zf98j9hshn23ykjgj2f6jfnsev5",
+      "restake": {
+        "address": "pb12pt2ds9cu80yruy5t86fuuz5t6tm37aj5w6c6q",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 1000000000
+      }
+    },
+    {
+      "name": "dymension",
+      "address": "dymvaloper1qlurl7qwvv8whj46h29pzej0ymqn7ts0ct7459",
+      "restake": {
+        "address": "dym1tycj5llp8gjw00zxgf2wqt682ukx36q6ts3nyu",
+        "run_time": "every 15 minutes",
+        "minimum_reward": 100000000000000000
+      }
+    },
+    {
+      "name": "shentu",
+      "address": "shentuvaloper1ltwg39j75vkx06prtd9gaug25qgkv29xr9femj",
+      "restake": {
+        "address": "shentu12pt2ds9cu80yruy5t86fuuz5t6tm37aj454y9p",
+        "run_time": ["00:00", "12:00"],
+        "minimum_reward": 1000000
+      }
+    },
+    {
+      "name": "atomone",
+      "address": "atonevaloper1nx4tej0d5f7pnarg56a9ykxmsdlt4e8xwvxazz",
+      "restake": {
+        "address": "atone12pt2ds9cu80yruy5t86fuuz5t6tm37ajnqd6py",
+        "run_time": ["every 1 hour"],
+        "minimum_reward": 1000000
+      }
+    }
+  ]
+}

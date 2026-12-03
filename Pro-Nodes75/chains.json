@@ -1,0 +1,36 @@
+{
+	"$schema": "../chains.schema.json",
+	"name": "Pro-Nodes75",
+	"chains": [		
+		{
+			"name": "terra2",
+			"address": "terravaloper1puzp2yjqps43x7nse33svljc550xjz35jxg432",
+			"restake": 
+			{
+				"address": "terra12tfcch3m28qy07kw6xh7nwu9g5ecerf8m7nnae",
+				"run_time": ["00:00","12:00"],
+				"minimum_reward": 500000
+			}
+		},
+		{
+			"name": "dymension",
+			"address": "dymvaloper128sljm393cl62zwttfdkm65pkaz56gt0zf79sp",
+			"restake": 
+			{
+				"address": "dym15awlwz5twkvjrvtte36sqre03zq75tutv58s6v",
+				"run_time": ["00:00","12:00"],
+				"minimum_reward": 500000000000000000
+			}
+		},
+		{
+			"name": "celestia",
+			"address": "celestiavaloper18jfnwguaqsmpu4fhyk8y8phdurmwtjuy6puw6e",
+			"restake": 
+			{
+				"address": "celestia1kr33u3tq4uxn35g5jakxt3thuxqlqp9y7a57am",
+				"run_time": ["00:00","12:00"],
+				"minimum_reward": 500000
+			}
+		}
+	]
+}

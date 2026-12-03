@@ -1,0 +1,33 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Cephalopod Equipment Corp",
+  "chains": [
+    {
+      "name": "osmosis",
+      "address": "osmovaloper1x20lytyf6zkcrv5edpkfkn8sz578qg5s833swz",
+      "restake": {
+        "address": "osmo12dv4fmc0rgugw6s0g97tjpntz0mgawrccqyetc",
+        "run_time": "18:00",
+        "minimum_reward": 10000
+      }
+    },
+    {
+      "name": "cosmoshub",
+      "address": "cosmosvaloper16k579jk6yt2cwmqx9dz5xvq9fug2tekvlu9qdv",
+      "restake": {
+        "address": "cosmos12dv4fmc0rgugw6s0g97tjpntz0mgawrcsmhfa2",
+        "run_time": "18:00",
+        "minimum_reward": 10000
+      }
+    },
+    {
+      "name": "akash",
+      "address": "akashvaloper1x20lytyf6zkcrv5edpkfkn8sz578qg5sjyfzx8",
+      "restake": {
+        "address": "akash12dv4fmc0rgugw6s0g97tjpntz0mgawrcaq6wys",
+        "run_time": "18:00",
+        "minimum_reward": 10000
+      }
+    }
+  ]
+}

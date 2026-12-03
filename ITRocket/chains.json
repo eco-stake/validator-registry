@@ -1,0 +1,24 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "ITRocket",
+  "chains": [
+    {
+      "name": "atomone",
+      "address": "atonevaloper1pucqpsdadfgrvk90tt93slpwwu4vdf24p2yvsq",
+      "restake": {
+        "address": "atone189gdqrgc5nyzxmrqme4edzvngtmtx2853egmvf",
+        "run_time": "10:00",
+        "minimum_reward": 1000000
+      }
+    },
+    {
+      "name": "celestia",
+      "address": "celestiavaloper1gl0rg3g0pkcpr8umj2hvlhha06ecjd65yt96z5",
+      "restake": {
+        "address": "celestia189gdqrgc5nyzxmrqme4edzvngtmtx285wn9vqu",
+        "run_time": "10:00",
+        "minimum_reward": 1000000
+      }
+    }
+  ]
+}

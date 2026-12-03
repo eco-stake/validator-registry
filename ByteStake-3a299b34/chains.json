@@ -1,0 +1,15 @@
+{
+    "$schema": "../chains.schema.json",
+    "name": "ByteStake",
+    "chains": [
+        {
+            "name": "coreum",
+            "address": "corevaloper1dh2vuvhtryv8wl62lrnuw9q5f8jf2ex5lp6glu",
+            "restake": {
+                "address": "core1n3jst8flvlujf6mml9n5hyg6ta3l7yk9k7hzuh",
+                "run_time": "every 8 hours",
+                "minimum_reward": 100000
+            }
+        }
+    ]
+}

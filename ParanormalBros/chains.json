@@ -1,0 +1,33 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "POSITIVA Ultra",
+  "chains": [
+    {
+      "name": "persistence",
+      "address": "persistencevaloper12h04lmculrelc2jeqhfd87688jsn8edflk5t5q",
+      "restake": {
+        "address": "persistence1ae3m8smqh6xudxwtl8th23lqxnvq7lppg6gxr8",
+        "run_time": "12:00",
+        "minimum_reward": 100000
+      }
+    },
+    {
+      "name":"haqq",
+      "address": "haqqvaloper1zsujldhz9azrfewl0gex5ey8f6kvf9dk6ufk47",
+      "restake": {
+        "address": "haqq1kyyvjqp3pdyk2j5cl66hk327n58n8czc0z7l7t",
+        "run_time": "12:00",
+        "minimum_reward": 1000000000000000000
+        }
+    },
+    {
+      "name": "cosmoshub",
+      "address": "cosmosvaloper1jftg6dzhsu7kvn9vyztsnegqfrrzlcgeklyvgu",
+      "restake": {
+        "address": "cosmos1ae3m8smqh6xudxwtl8th23lqxnvq7lppxkw4dr",
+        "run_time": "12:00",
+        "minimum_reward": 1000000
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "Basement Nodes ⚡",
+  "chains": [
+    {
+      "name": "terra",
+      "address": "terravaloper1ymc8xyylgassjcpnx07q0ns9emusecxkz9stpl",
+      "restake": {
+        "address": "terra1cmh8mmq95vgnrxpjwptf98nsh5wc99ws0dk8n4",
+        "run_time": [
+          "09:00"
+        ],
+        "minimum_reward": 1000000
+      }
+    },
+    {
+      "name": "genesisl1",
+      "address": "genesisvaloper189fpxmwddv263uteuna9hjrvqf8wj94nwerqht",
+      "restake": {
+        "address": "genesis1huu7eseslhk9nkytdkdlpc3wuvezu66z5mxjuw",
+        "run_time": [
+          "09:00"
+        ],
+        "minimum_reward": 100000000000000000
+      }
+    }
+  ]
+}
