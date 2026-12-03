@@ -6,7 +6,7 @@
       "name": "epix",
       "address": "epixvaloper19ctfr9gcmu36q05zp6jtqwzzvt2cvpm9wx77ck",
       "restake": {
-        "address": "epix10dcrntf66hypmd439lswu7v9m8uzhrc92wk2qr",
+        "address": "epix1fdlqh2fv26mdhs5hflwmhmxyn40llqurca5trw",
         "run_time": "every 2 hours",
         "minimum_reward": 10000000000000000000
       }
@@ -15,7 +15,7 @@
       "name": "thejaynetwork",
       "address": "yjayvaloper1ajlz2jv7zh98sda3tu506jm299trdwer7ryvvf",
       "restake": {
-        "address": "yjay1ls88l7hr2zept7tmt6pcyj3q0zyphsa0f6r8lf",
+        "address": "yjay1hlp4lwurts68jj5n0ecwujamjghr76td6njkq9",
         "run_time": "every 3 hours",
         "minimum_reward": 1500000
       }
@@ -24,7 +24,7 @@
       "name": "mucoin",
       "address": "mucvaloper1raxr4ttf76ule26xw73wmt746xes89j02m7x5q",
       "restake": {
-        "address": "muc1ls88l7hr2zept7tmt6pcyj3q0zyphsa08dd6w4",
+        "address": "muc17jvevera52660rwl5xeva8ptjuxh8lhytz8hee",
         "run_time": "every 3 hours",
         "minimum_reward": 10000000
       }
@@ -33,7 +33,7 @@
       "name": "safrochain",
       "address": "addr_safrovaloper1ace7ugm23gclh89pry9ck3pz0clvq3q455yez8",
       "restake": {
-        "address": "addr_safro1ls88l7hr2zept7tmt6pcyj3q0zyphsa0p650yz",
+        "address": "addr_safro13lrecfq7vxd92uw2eaq8750qz486c83kajze4d",
         "run_time": "every 3 hours",
         "minimum_reward": 10000000
       }
