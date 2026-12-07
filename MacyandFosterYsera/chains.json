@@ -6,7 +6,7 @@
             "name": "coreum",
             "address": "corevaloper15jt4n79afsyed2maw76advx7x2w5gxvvre9ve4",
             "restake": {
-                "address": "core1jquavqmeeh9r57ms8atlyrhaylmv9xqxaqlt2z",
+                "address": "core1vs5r7m7dyzw8al3kpv3pqyh435rakzkzlp2xtm",
                 "run_time": "every 6 hours",
                 "minimum_reward": 100000
             }
