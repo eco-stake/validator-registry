@@ -12,15 +12,6 @@
       }
     },
     {
-      "name": "zetachain",
-      "address": "zetavaloper1sgvmu56yg3rtpyylrqmvhse2waswn6j3j3l074",
-      "restake": {
-        "address": "zeta1ypwym0rz4gn4qgj3y34u8hxjpq5x45r4dgex87",
-        "run_time": "every 4 hours",
-        "minimum_reward": 60000000000000000
-      }
-    },
-    {
       "name": "cosmoshub",
       "address": "cosmosvaloper1x8yjkhrffte4850tzdtfuq6nhs5vf950l86uea",
       "restake": {
