@@ -1,0 +1,15 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "First Block",
+  "chains": [
+    {
+      "name": "epix",
+      "address": "epixvaloper126p53el27km88yfadgqhrnwdye3m4gzhfrxae9",
+      "restake": {
+        "address": "epix1vwkl22trsyvdvvg7uq7vdfrfpg32lktr883kjd",
+        "run_time": "every 1 hour",
+        "minimum_reward": 1000000000000000000
+      }
+    }
+  ]
+}
