@@ -1,0 +1,13 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "The Ark",
+  "chains": [{
+    "name": "epix",
+    "address": "epixvaloper1a7h568msk3tl9jjtyemx65z5a5fjnepysgqzd9",
+    "restake": {
+      "address": "epix1xkzfjtmfkm7pdjqhj2qn8reddkxqfsyqrr0lgs",
+      "run_time": "every 5 minutes",
+      "minimum_reward": 2000000000000000000
+    }
+  }]
+}
