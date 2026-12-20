@@ -1,0 +1,18 @@
+{
+  "$schema": "../chains.schema.json",
+  "name": "DEEPSTATE",
+  "chains": [
+    {
+      "name": "terra2",
+      "address": "terravaloper1re2zywqcy5j9a55mzln0c8wya35qluen2w5vnr",
+      "restake": {
+        "address": "terra1e3zghyh0g9uqa5qp0nnjr0xnnkk5hkfmsm7t7u",
+        "run_time": [
+          "09:00",
+          "21:00"
+        ],
+        "minimum_reward": 1000000
+      }
+    }
+  ]
+}
