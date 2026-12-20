@@ -94,7 +94,12 @@
     },
     {
       "name": "fetchhub",
-      "address": "fetchvaloper1c7e58ruplz94zp8wcgdh7fwc8u232gzgxwy9qe"
+      "address": "fetchvaloper1c7e58ruplz94zp8wcgdh7fwc8u232gzgxwy9qe",
+      "restake": {
+        "address": "fetch1a96tk40kwfpppxg8neer35qxnsjxqgvjg65rtt",
+        "run_time": "every 12 hours",
+        "minimum_reward": 1000000000000000000
+      }
     },
     {
       "name": "firmachain",
@@ -188,7 +193,12 @@
     },
     {
       "name": "oraichain",
-      "address": "oraivaloper13ng9hakf2x4s0efnghkm4e557jm2wlukew97ey"
+      "address": "oraivaloper13ng9hakf2x4s0efnghkm4e557jm2wlukew97ey",
+      "restake": {
+        "address": "orai1a96tk40kwfpppxg8neer35qxnsjxqgvjg5tyg0",
+        "run_time": "every 12 hours",
+        "minimum_reward": 1000000
+      }
     },
     {
       "name": "persistence",
