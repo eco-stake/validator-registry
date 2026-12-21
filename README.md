@@ -75,3 +75,13 @@ Example endpoints:
 Make any changes you want to your operation. Submit a PR and it will be merged as soon as possible - REStake automatically updates from this repository so this will speed up the process a lot. 
 
 If you want to contribute to improving the registry as a whole, check the issues or get in touch on Discord/Twitter/email/wherever.
+
+By submitting a pull request you agree that your contribution is licensed under the [Creative Commons Attribution 4.0 International License (CC-BY-4.0)](LICENSE).
+
+## License
+
+The contents of this repository, including validator data and JSON schemas, are licensed under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for the full text.
+
+You are free to share and adapt the data for any purpose, including commercially, provided you give appropriate credit. Suggested attribution:
+
+> Validator data from the [Cosmos Validator Registry](https://github.com/eco-stake/validator-registry) by ECO Stake and contributors, licensed under CC-BY-4.0.
