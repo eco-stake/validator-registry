@@ -8,7 +8,7 @@
       "restake": {
         "address": "shido12p6ann9v5ns9sm4mljwvlxrslndq39w2nxn9np",
         "run_time": "every 5 minutes",
-        "minimum_reward": 1000000000000000000
+        "minimum_reward": 100000000000000000
       }
     }
   ]
